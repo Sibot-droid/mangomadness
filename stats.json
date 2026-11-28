@@ -1,6 +1,6 @@
 {
  "station": "MangoMadness",
- "generated": "2026-11-28T18:00:18.673Z",
+ "generated": "2026-11-28T19:00:18.848Z",
  "collectedFor": "2026-11-29",
  "intervalMinutes": 60,
  "batteryKwh": 13.5,
@@ -29,7 +29,7 @@
   "imp": 164.3,
   "selfSuff": 0.77,
   "coverage": 0.99,
-  "genDays": 28,
+  "genDays": 29,
   "conDays": 28
  },
  "year": {
@@ -41,7 +41,7 @@
   "imp": 1504.12,
   "selfSuff": 0.76,
   "coverage": 0.98,
-  "genDays": 322,
+  "genDays": 323,
   "conDays": 322
  }
 }
