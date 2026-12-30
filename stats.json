@@ -1,7 +1,7 @@
 {
  "station": "MangoMadness",
- "generated": "2026-12-30T12:00:19.228Z",
- "collectedFor": "2026-12-30",
+ "generated": "2026-12-30T13:00:18.904Z",
+ "collectedFor": "2026-12-31",
  "intervalMinutes": 60,
  "batteryKwh": 13.5,
  "day": {
